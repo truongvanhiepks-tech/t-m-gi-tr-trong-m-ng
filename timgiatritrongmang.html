@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+    </head>
+    <body>
+        <script>
+            let nhapgiatri = +prompt("nhập số");
+            let numbers = [-2, 2, 4, -6, 8];
+            let chiso = -1;
+            for (let i = 0; i < numbers.length; i++) {
+                if (nhapgiatri == numbers[i]) {
+                    chiso = i;
+                }
+            }
+            if (chiso > -1) {
+                document.write(
+                    "giá trị " +
+                        nhapgiatri +
+                        " được tìm thấy ở chỉ số : " +
+                        chiso,
+                );
+            } else {
+                document.write("giá trị " + nhapgiatri + " không tìm thấy");
+            }
+        </script>
+    </body>
+</html>
